@@ -1,1 +1,12 @@
-# Prozy-Clothing
+# Prozy Clothing • Vercel edition
+
+Deploy this folder as one Vercel project. No Supabase, local database or second admin website is used. The HTML alone cannot run this edition.
+
+1. Extract the ZIP. Import the folder through a private Git repository into Vercel, or run npx vercel from the folder. Choose Other, Node 24, no build command, and public for the output directory. Keep api alongside public.
+2. In Vercel Storage create a PRIVATE Blob store. Connect it to this project in Production so Vercel provides BLOB_READ_WRITE_TOKEN. Use separate storage for tests and previews. Do not share this store between projects.
+3. Add ADMIN_PASSWORD as a sensitive Production environment variable in Project Settings. Generate a unique random password of at least 20 characters. There is no default password. Keep both secrets out of HTML and Git. Redeploy after connecting storage or changing secrets. Use the production HTTPS domain.
+4. In Vercel Firewall add rate limits to POST /api/store to protect login and order submissions. Review current commercial hosting terms, usage and charges before selling.
+5. Click the copyright at the bottom, sign in, and open Products. Replace the six recreated mockups with original product photos before selling. Upload JPEG, PNG or WebP under 3 MB per image. Use Make cover to set the main photo. Archive tees instead of deleting old product IDs. Relink their slides before publishing. Use Hero slides to reorder, set optional images and headlines, and link to active products. Check Store copy, sizing, policies and Appearance. Use Preview to check the homepage draft and Publish to save it. Reload the storefront to see updates. Draft edits stay in this tab until published. Uploads are stored immediately. Removing a photo detaches it without erasing its stored file.
+6. Test in a separate browser. Place a COD order. Check the reference in Orders, set the actual delivery fee and confirm it with the buyer. Dispatch requires courier details. Orders refresh every minute while Overview or Orders is open. Delivered sales exclude delivery charges. No automatic messages are sent. Protect customer data, keep backups and remove expired records according to your retention policy. Do not share a device with an active admin session. Sign out after editing. Session lifetime is six hours.
+
+Storage uses shop.json, media/ and orders/ in the private store. Uploaded catalogue images are viewable through the site. Never upload private documents. Keep orders and customer information out of public store copy. The dashboard reads individual orders and suits small temporary drops. Monitor Blob operations and transfer as order volume grows. The package contains no live orders or credentials.
